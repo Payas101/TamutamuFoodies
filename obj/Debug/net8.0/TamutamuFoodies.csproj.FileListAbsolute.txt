@@ -1,0 +1,8 @@
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.csproj.AssemblyReference.cache
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.AssemblyInfoInputs.cache
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.AssemblyInfo.cs
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.csproj.CoreCompileInputs.cache
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.RazorAssemblyInfo.cache
+C:\Users\hp\TamutamuFoodies\obj\Debug\net8.0\TamutamuFoodies.RazorAssemblyInfo.cs

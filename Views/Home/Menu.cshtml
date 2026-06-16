@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Our Menu - Tamutamu Foodies";
+}
+
+<div class="container mt-5">
+    <h1 class="text-center mb-5 display-4 fw-bold text-success">🍽️ Tamutamu Foodies Menu</h1>
+
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">@item.Name</h5>
+                        <p class="card-text text-muted">@item.Description</p>
+                        <p class="fw-bold text-success fs-4">KSh @item.Price.ToString("0")</p>
+
+                        @if (!string.IsNullOrEmpty(item.Tags))
+                        {
+                            <span class="badge bg-warning">@item.Tags</span>
+                        }
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
